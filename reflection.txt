@@ -1,0 +1,18 @@
+CODEFEST 2026 – LAB 2 REFLECTION
+
+1. How did you use a class selector?
+
+- I used the .activity-card class selector in CSS to style the three event activity blocks. 
+  It gives each block the same background color, border, rounded corners, and padding.
+
+2. Where did you use margin and padding, and how did their effects differ?
+
+- I used margin to create space outside elements, such as the activity cards. 
+  I used padding to create space inside elements, between their content and borders.
+  Margin separates elements, while padding adds inner space.
+
+3. What problem did you encounter, and how did you fix it?**
+
+- One problem was making the text readable against the background image. 
+  I fixed this by adding a dark gradient overlay and using light-colored text. 
+  This helped improve the visibility of the text while maintaining the website's design.
